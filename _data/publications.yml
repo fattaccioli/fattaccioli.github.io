@@ -25,7 +25,7 @@
 #  Keep entries in reverse chronological order inside each type.
 # =====================================================================
 
-- type: article
+- type: preprint
   year: 2026
   authors: H. Uhl, D. Cuvelier, S. Michelis, C. Pompili, F. Niedergang, B. Dumat, J.-M. Mallet, J. Fattaccioli
   title: 'Deformable droplet targets reveal mechanical sequence of phagocytic engulfment'
