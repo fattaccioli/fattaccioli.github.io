@@ -492,9 +492,12 @@
   year: 2026
   authors: L. Bruno, H. Uhl, L. Vimeux, M. Karnat, J.-F. Rupprecht, E. Donnadieu, J. Fattaccioli, P. Pierobon
   title: Lipid droplet–based passive tracking to probe tissue dynamics in lymph node slices
-  venue: 'Methods in Molecular Biology: Real-Time Imaging of Immune Cells'
-  details: (2026, In Press)
+  venue: Real-Time Imaging of Immune Cells
+  details: Methods in Molecular Biology, vol. 3082, Humana, New York (2026)
   tags: [aapc]
+  links:
+  - label: DOI
+    url: https://doi.org/10.1007/978-1-0716-5579-5_8
 
 - type: chapter
   year: 2023
