@@ -42,12 +42,12 @@
   status: Under review
   tags: [aapc]
 
-- type: preprint
+- type: article
   year: 2026
   authors: C. Pompili, M. Depierre, S. Debrais, H. MC von Giesen, H. Uhl, V. Mignon, B. Saubamea, M. Foretz, B. Viollet, B. Dumat, J.-M. Mallet, J. Fattaccioli, F. Niedergang
   title: Phagocytosis by the Macrophage Mannose Receptor relies on AMPK to control microtubules and actin dynamics
   venue: Journal of Cell Science
-  status: Under review
+  status: Accepted
   tags: [aapc]
 
 - type: preprint
